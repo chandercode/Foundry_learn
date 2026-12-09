@@ -18,3 +18,6 @@ docs/
 .env
 .env.*
 !.env.example
+
+# Local SSH key accidentally saved with the ssh-agent command name
+/VotingProject/eval *ssh-agent -s*
